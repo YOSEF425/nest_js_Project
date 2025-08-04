@@ -16,7 +16,7 @@ export class ShiftsController {
       throw new UnauthorizedException('Missing or invalid Authorization header');
     }
 
-    const token = authHeader.split(' ')[1]; // Extract token from "Bearer <token>"
+    const token = authHeader.split(' ')[1]; 
     const payload = this.shifts.verifyToken(token) as jwt.JwtPayload;
 
     if (payload.role === 'soldier') {

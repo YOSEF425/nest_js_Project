@@ -5,18 +5,6 @@ import { CreationAttributes } from 'sequelize';
 import { CreateShiftDto } from './shiftsDTO'
 import * as jwt from 'jsonwebtoken';
 
-// @Injectable()
-// export class ShiftsService {
-//   constructor(
-//     @InjectModel(Shift)
-//     private readonly shiftModel: typeof Shift,
-//   ) {}
-
-//   async createShift(data: CreateShiftDto): Promise<Shift> {
-//   return this.shiftModel.create(data);
-// }
-
-// }
 
 @Injectable()
 export class ShiftsService{

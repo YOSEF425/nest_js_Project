@@ -7,11 +7,13 @@ import { Assignment } from './assignments/assignment.model';
 import {User} from './users/users.model';
 import { Shift } from './shifts/shifts.model';
 import { AuthModule } from './auth/auth.module';
+import { ShiftsModule } from './shifts/shifts.module';
 
 
 @Module({
   imports: [
     AuthModule,
+    ShiftsModule,
     JwtModule,
     SequelizeModule.forRoot({
       dialect: 'mysql',
